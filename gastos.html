@@ -412,6 +412,20 @@ section + section{border-top:1px solid var(--rule)}
 .kj-closeform input{display:block;width:100%;border:1px solid var(--rule-2);border-radius:8px;padding:8px 10px;font-size:14px;background:var(--surface);box-sizing:border-box;margin-top:4px}
 .kj-closeform .kn-actions{grid-column:1/-1;margin-top:0}
 .kj-empty{font-size:14px;color:var(--muted);margin-top:12px}
+/* kn-ch */
+.kn-ch .body{max-width:none}
+.kn-ch .body p,.kn-ch .body ul{max-width:70ch}
+.kn-ch-img{display:block;margin:12px 0 4px}
+.kn-ch-img img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:8px}
+.kn-ch-cap{font-size:12px;color:var(--muted);margin:0 0 6px}
+.kn-ch-wrap{overflow-x:auto}
+.kn-ch-wrap .note-table{min-width:560px}
+.kn-ch .note-table td:last-child{font-variant-numeric:normal}
+.kn-ch .num td:not(:first-child){font-variant-numeric:tabular-nums;white-space:nowrap}
+.kn-act{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;white-space:nowrap;letter-spacing:.03em}
+.kn-act.buy{background:var(--good-soft);color:var(--good-text)} .kn-act.short{background:var(--bad-soft);color:var(--bad-text)}
+.kn-code{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;overflow-x:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;color:var(--ink);tab-size:4;margin:8px 0}
+/* /kn-ch */
 /* /knowledge */
 </style>
 
@@ -670,6 +684,70 @@ section + section{border-top:1px solid var(--rule)}
     <div id="kj-stats" class="kj-stats"></div>
     <div id="kj-list"></div>
   </div>
+
+<!-- kn-chapters -->
+  <div class="kn-card" id="kn-chapters">
+    <div class="eyebrow">Pattern chapters</div>
+    <p class="kn-rule">One card per chapter of the book: the picture of the setups, when to buy and sell, the book's numbers, and the code that finds it. Open a card to read it.</p>
+  </div>
+<details class="note kn-ch" id="kn-ch-1">
+<summary><h3>Chapter 1: Broadening Bottoms</h3><div class="meta"><span>Pages 11-27</span><span>&middot;</span><span>6 setups</span><span class="tag">Chart patterns</span></div><div class="tk">Megaphone after a downtrend: higher highs and lower lows, top line slopes up, bottom line slopes down, at least 2 minor highs and 2 minor lows.</div></summary>
+<div class="body">
+<a class="kn-ch-img" href="img/chapter1_broadening_bottom_candlesticks.png" target="_blank" rel="noopener"><img src="img/chapter1_broadening_bottom_candlesticks.png" alt="Six candlestick panels of a broadening bottom, each with the entry and exit marked: lower-line bounce, upper-line rejection, partial decline, partial rise, five-point reversal and busted upside breakout." loading="lazy"></a>
+<p class="kn-ch-cap">Illustrative candles, not real trades. Tap the image to open it full size.</p>
+<h4>The setups</h4>
+<div class="kn-ch-wrap"><table class="note-table"><tr><th>Setup</th><th>Action</th><th>When</th><th>Stop</th><th>Exit</th></tr><tr><td><b>1. Lower-line bounce</b></td><td><span class="kn-act buy">BUY</span></td><td>The pattern already has 2 minor highs and 2 minor lows. Price touches the lower line and turns up.</td><td>0.15 below that minor low; raise it under each new minor low.</td><td>Sell when price turns down at the upper line or in a partial rise. Do not sell too soon: an up breakout may follow.</td></tr><tr><td><b>2. Upper-line rejection</b></td><td><span class="kn-act short">SELL SHORT</span></td><td>Price touches the upper line and turns down.</td><td>0.15 above the highest high; lower it above each new minor high.</td><td>Cover when price turns up at the lower line.</td></tr><tr><td><b>3. Partial decline</b></td><td><span class="kn-act buy">BUY</span></td><td>Price leaves the upper line and turns up before it reaches the lower line.</td><td>Just below the low of the partial decline.</td><td>Measure-rule target. It called the up breakout 80% of the time in bull markets, 65% in bear markets.</td></tr><tr><td><b>4. Partial rise</b></td><td><span class="kn-act short">SELL SHORT</span></td><td>Price leaves the lower line and turns down before it reaches the upper line.</td><td>Just above the high of the partial rise.</td><td>Measure-rule target. It called the down breakout 67% of the time in bull markets, 65% in bear markets.</td></tr><tr><td><b>5. Five-point reversal</b></td><td><span class="kn-act buy">BUY</span></td><td>Five alternating touches (3 minor highs, 2 minor lows), then a partial decline. Rare: 5 of the 77 patterns examined.</td><td>Just below the low of the partial decline.</td><td>Same as the partial decline.</td></tr><tr><td><b>6. Busted upside breakout</b></td><td><span class="kn-act short">SELL SHORT</span></td><td>Price closes above the formation high, moves less than 5%, then closes below the formation low.</td><td>Above the formation high.</td><td>Formation low minus the height. Busted patterns fell 26% (bull) and 43% (bear) on few samples. The mirror, a busted downside breakout, is a buy.</td></tr></table></div>
+<h4>The rules</h4>
+<ul><li><b>Breakout:</b> close above the highest high (up) or below the lowest low (down).</li><li><b>Measure rule:</b> height = highest high - lowest low; up target = highest high + height; down target = lowest low - height.</li><li><b>Stop:</b> long: 0.15 below the minor low, trailed to 0.15 below each prior minor low; short: 0.15 above the minor high.</li><li><b>Early signal:</b> partial decline predicts an up breakout (80% in bull markets); partial rise predicts a down breakout (67%).</li></ul>
+<h4>The book's numbers, by market and breakout direction</h4>
+<div class="kn-ch-wrap"><table class="note-table num"><tr><th></th><th>Bull, up</th><th>Bear, up</th><th>Bull, down</th><th>Bear, down</th></tr><tr><td>Patterns in the sample</td><td>92</td><td>34</td><td>79</td><td>32</td></tr><tr><td>Performance rank</td><td>17/23</td><td>12/19</td><td>17/21</td><td>18/21</td></tr><tr><td>Break-even failure rate</td><td>10%</td><td>9%</td><td>16%</td><td>9%</td></tr><tr><td>Average rise or decline</td><td>27%</td><td>21%</td><td>-15%</td><td>-18%</td></tr><tr><td>Reached the measure-rule target</td><td>59%</td><td>53%</td><td>44%</td><td>31%</td></tr><tr><td>Throwback or pullback</td><td>41%</td><td>44%</td><td>42%</td><td>56%</td></tr><tr><td>Busted-pattern move</td><td>51%</td><td>28%</td><td>-26%</td><td>-43%</td></tr><tr><td>Days to the ultimate high or low</td><td>112</td><td>65</td><td>40</td><td>24</td></tr><tr><td>Median height, % of breakout price</td><td>15.13%</td><td>16.0%</td><td>17.5%</td><td>20.06%</td></tr><tr><td>Best volume trend</td><td>falling</td><td>falling</td><td>rising</td><td>rising</td></tr></table></div>
+<p class="kn-ch-cap">All numbers are &#x27;perfect trades&#x27; on DAILY charts, 1991-2004, no commissions. Use them to compare setups, not as expected returns.</p>
+<h4>For best performance</h4>
+<ul><li>Trade with the market: bull + up breakout, bear + down breakout</li><li>Trade busted patterns in the new direction</li><li>Avoid down breakouts in a bull market (highest failure rate)</li><li>Check overhead resistance / underlying support first; throwbacks and pullbacks hurt</li><li>Use partial rises / declines to enter early, with a stop</li><li>Prefer tall and narrow patterns; avoid short and wide</li><li>Watch for a trend change 5-6 weeks after the breakout</li><li>Prefer a random volume shape (flat, rising, falling) over U or dome</li></ul>
+<h4>The setups as code</h4>
+<p>Find the market regime first, then the pattern, then the setup. This is the part that turns a detection into a buy or sell alert.</p>
+<pre class="kn-code"><code># Chapter 1, Broadening Bottoms: the six setups as code.
+# bars = [time, open, high, low, close, volume]; d = the detection from
+# pattern_detectors.detect_broadening(bars); top(i) / bot(i) = the two trend lines.
+# Full version: chartPattern/src/pattern_alerts.py
+
+def signals(d, bars, top, bot, tol, buf=0.15):
+    n, last = len(bars), bars[-1][4]
+    out = []
+
+    if d.status == &quot;forming&quot;:                      # still inside the megaphone
+        i, price, side = last_swing(d)             # newest minor high or minor low
+        if side == &quot;low&quot; and last &gt; price:         # price has turned up
+            if d.partial == &quot;partial_decline&quot;:     # 3 and 5: turned before the lower line
+                out.append((&quot;BUY&quot;, &quot;partial decline&quot;, price - buf, d.target_up))
+            elif price - bot(i) &lt;= tol:            # 1: it touched the lower line
+                out.append((&quot;BUY&quot;, &quot;lower-line bounce&quot;, price - buf, top(n - 1)))
+        if side == &quot;high&quot; and last &lt; price:        # price has turned down
+            if d.partial == &quot;partial_rise&quot;:        # 4: turned before the upper line
+                out.append((&quot;SELL SHORT&quot;, &quot;partial rise&quot;, price + buf, d.target_down))
+            elif top(i) - price &lt;= tol:            # 2: it touched the upper line
+                out.append((&quot;SELL SHORT&quot;, &quot;upper-line rejection&quot;, price + buf, bot(n - 1)))
+
+    elif d.status == &quot;breakout_up&quot;:                # a CLOSE above the highest high
+        out.append((&quot;BUY&quot;, &quot;breakout up&quot;, d.lows[-1][1] - buf, d.target_up))
+    elif d.status == &quot;breakout_down&quot;:              # a CLOSE below the lowest low
+        out.append((&quot;SELL SHORT&quot;, &quot;breakout down&quot;, d.highs[-1][1] + buf, d.target_down))
+
+    elif d.status == &quot;busted_up&quot;:                  # 6: up breakout moved &lt; 5%, then closed below the low
+        out.append((&quot;SELL SHORT&quot;, &quot;busted upside breakout&quot;, d.highest_high + buf, d.target_down))
+    elif d.status == &quot;busted_down&quot;:                # mirror of 6
+        out.append((&quot;BUY&quot;, &quot;busted downside breakout&quot;, d.lowest_low - buf, d.target_up))
+
+    return out                                     # (action, setup, stop, target)
+
+# Measure rule: height = highest high - lowest low
+#   target_up = highest high + height      target_down = lowest low - height
+# Market regime first: SPY daily with the 20% swing rule. Bull + BUY or bear + SELL SHORT
+# is with the market; the other two are against it and the book&#x27;s odds are worse.</code></pre>
+<p class="src">Source: Thomas N. Bulkowski, Encyclopedia of Chart Patterns, 2nd ed. (Wiley, 2005), chapter 1. Stops of 0.15 are the book's, for daily charts.</p>
+</div>
+</details>
+  <!-- /kn-chapters -->
 
   <div class="kn-card">
     <div class="eyebrow">What each blank means</div>
